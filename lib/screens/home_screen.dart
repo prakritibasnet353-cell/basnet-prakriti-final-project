@@ -34,8 +34,11 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          'Recipe Explorer',
-          style: TextStyle(fontWeight: FontWeight.bold),
+          'Receipe Explorer',
+          style: TextStyle(
+            fontWeight: FontWeight.bold
+            
+            ),
         ),
         centerTitle: true,
 
@@ -122,6 +125,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   },
 
                   child: Card(
+                   
                     elevation: 3,
                     clipBehavior: Clip.antiAlias,
                     shape: RoundedRectangleBorder(
@@ -152,6 +156,8 @@ class _HomeScreenState extends State<HomeScreen> {
                             style: const TextStyle(
                               fontSize: 17,
                               fontWeight: FontWeight.bold,
+                              
+
                             ),
                           ),
                         ),

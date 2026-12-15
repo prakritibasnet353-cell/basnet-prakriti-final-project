@@ -42,7 +42,7 @@ class AboutScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 21,
                   fontWeight: FontWeight.bold,
-                  color: Colors.deepOrange,
+                  color: Colors.blue,
                 ),
               ),
               const SizedBox(height: 10),

@@ -68,9 +68,11 @@ class _SearchScreenState extends State<SearchScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        
         title: const Text(
           'Search Recipes',
           style: TextStyle(fontWeight: FontWeight.bold),
+         
         ),
       ),
 
